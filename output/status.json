@@ -1,6 +1,6 @@
 {
   "repo": "Zhufei8889/yingshicang-config",
-  "generated_at": "2026-12-09 00:38:44",
+  "generated_at": "2026-12-09 14:35:20",
   "total": 20,
   "success": 8,
   "failed": 12,
@@ -21,7 +21,7 @@
       "url": "https://d.kstore.dev/download/9280/wex.json",
       "used_url": "https://d.kstore.dev/download/9280/wex.json",
       "error": "",
-      "updated_at": "2026-12-09 00:36:13"
+      "updated_at": "2026-12-09 14:33:59"
     },
     {
       "id": "laoliubei",
@@ -30,7 +30,7 @@
       "url": "https://raw.liucn.cc/box/m.json",
       "used_url": "https://raw.liucn.cc/box/m.json",
       "error": "",
-      "updated_at": "2026-12-09 00:36:13"
+      "updated_at": "2026-12-09 14:33:59"
     },
     {
       "id": "xiaoma",
@@ -57,7 +57,7 @@
       "url": "http://xhztv.top/xhz",
       "used_url": "http://xhztv.top/xhz",
       "error": "",
-      "updated_at": "2026-12-09 00:36:14"
+      "updated_at": "2026-12-09 14:34:01"
     },
     {
       "id": "shiguang",
@@ -75,7 +75,7 @@
       "url": "http://ztha.top/TVBox/GYCK.json",
       "used_url": "http://ztha.top/TVBox/GYCK.json",
       "error": "",
-      "updated_at": "2026-12-09 00:36:17"
+      "updated_at": "2026-12-09 14:34:03"
     },
     {
       "id": "fantaiying",
@@ -102,7 +102,7 @@
       "url": "http://124.71.19.220/c/1",
       "used_url": "http://124.71.19.220/c/1",
       "error": "",
-      "updated_at": "2026-12-09 00:37:59"
+      "updated_at": "2026-12-09 14:34:49"
     },
     {
       "id": "gaotianliuyun",
@@ -111,7 +111,7 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "used_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "error": "",
-      "updated_at": "2026-12-09 00:37:59"
+      "updated_at": "2026-12-09 14:34:49"
     },
     {
       "id": "okjack",
@@ -119,7 +119,7 @@
       "status": "failed",
       "url": "https://gitee.com/okjack/okk/raw/master/op.txt",
       "used_url": "",
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+      "error": "HTTP Error 404: Not Found",
       "updated_at": null
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://xhdwc.tk/0",
       "used_url": "https://dxawi.github.io/0/0.json",
       "error": "",
-      "updated_at": "2026-12-09 00:38:41"
+      "updated_at": "2026-12-09 14:35:12"
     },
     {
       "id": "xiangyaqing",
@@ -156,7 +156,7 @@
       "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "used_url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "error": "",
-      "updated_at": "2026-12-09 00:38:41"
+      "updated_at": "2026-12-09 14:35:12"
     },
     {
       "id": "baohe",
