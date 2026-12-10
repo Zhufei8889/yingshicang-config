@@ -1,5 +1,5 @@
 {
-  "spider": "http://124.71.19.220/jar/1/spider.jar?g=none&v=58&j=ed6826b17aba8",
+  "spider": "http://124.71.19.220/jar/1/spider-v60.jar?j=efd1c6b1ad32b",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "lives": [
     {
@@ -27,7 +27,7 @@
       "type": 3,
       "api": "csp_Douban",
       "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-      "jar": "http://124.71.19.220/jar/1/tan2.jar?v=28"
+      "jar": "http://124.71.19.220/jar/1/tan2-v53.jar"
     },
     {
       "key": "JianSou",
