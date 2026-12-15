@@ -5,25 +5,25 @@
     {
       "name": "平台直播",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/0?v=1797096814",
+      "url": "http://124.71.19.220/live/1/0?v=1797369606",
       "playerType": 1
     },
     {
       "name": "Guovin",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/1?v=1797096814"
+      "url": "http://124.71.19.220/live/1/1?v=1797369606"
     },
     {
       "name": "港澳台",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/2?v=1797096814",
+      "url": "http://124.71.19.220/live/1/2?v=1797369606",
       "playerType": 1
     }
   ],
   "sites": [
     {
       "key": "drpy_js_豆瓣",
-      "name": "🔄️20261116✅免费版本",
+      "name": "🔄️20261215✅免费版本",
       "type": 3,
       "api": "csp_Douban",
       "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
@@ -48,6 +48,27 @@
       "ext": "{\"c\":\"PanCms\",\"k\":\"ZhiZhenPanCms\",\"e\":\"{\\\"site\\\":[\\\"http://118.89.172.248:22776\\\"],\\\"name\\\":\\\"网盘CMS\\\",\\\"danmu_api\\\":\\\"https://dm.211.li/nonay\\\"}\"}"
     },
     {
+      "key": "hjzhencai",
+      "name": "💖┃花卷┃4K💖",
+      "type": 3,
+      "api": "csp_HjZhenCai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\",\"danmu_api\":\"https://dm.211.li/nonay\"}"
+    },
+    {
+      "key": "csp_Wogg",
+      "name": "💖┃玩偶┃4K💖",
+      "type": 3,
+      "api": "csp_WoggSite",
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "changeable": 0,
+      "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ=="
+    },
+    {
       "key": "MuouPanCms",
       "name": "💖┃木偶┃4K💖",
       "type": 3,
@@ -63,7 +84,7 @@
       "api": "csp_Ac",
       "searchable": 1,
       "filterable": 1,
-      "ext": "{\"c\":\"PanCms\",\"k\":\"DuoPanCms\",\"e\":\"{\\\"site\\\":[\\\"https://tv.yydsys.cc\\\",\\\"https://tv.214521.xyz\\\"],\\\"name\\\":\\\"网盘CMS\\\",\\\"danmu_api\\\":\\\"https://dm.211.li/nonay\\\"}\"}"
+      "ext": "{\"c\":\"PanCms\",\"k\":\"DuoPanCms\",\"e\":\"{\\\"site\\\":[\\\"https://tv.yydsys.top\\\",\\\"https://tv.yydsys.cc\\\",\\\"https://tv.214521.xyz\\\"],\\\"name\\\":\\\"网盘CMS\\\",\\\"danmu_api\\\":\\\"https://dm.211.li/nonay\\\"}\"}"
     },
     {
       "key": "KuaiYPanCms",
@@ -101,14 +122,14 @@
       "filterable": 1
     },
     {
-      "key": "mino",
-      "name": "🍂┃MiNO┃秒播4K",
+      "key": "4kcz",
+      "name": "🍂┃厂长┃秒播",
       "type": 3,
-      "api": "csp_Ac",
+      "api": "csp_Cz4k",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": "{\"c\":\"MiNO\",\"k\":\"mino\",\"e\":{\"rotate_device\":1,\"auto_fallback\":1,\"danmu_api\":\"https://dm.211.li/nonay\"}}"
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
     },
     {
       "key": "AppDramaPingguo",
@@ -212,6 +233,46 @@
       "type": 3,
       "api": "csp_Dubk",
       "searchable": 1,
+      "filterable": 1
+    },
+    {
+      "key": "橘子",
+      "name": "🍂┃橘子┃影视",
+      "type": 3,
+      "api": "csp_AppDramaV5",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "橘汁",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.asjdhjhd.mgd.p3",
+        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+        "version": "3.0.7.0",
+        "decrypt": "1",
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "AppV7_Dsx",
+      "name": "🍂┃师兄┃影视",
+      "type": 3,
+      "api": "csp_DaShiXiong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "Gulu",
+      "name": "🍂┃咕噜┃影视",
+      "type": 3,
+      "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1
     },
     {
