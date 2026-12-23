@@ -515,7 +515,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261221】🐮",
+      "name": "🐮【更新日期:20261224】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -1007,6 +1007,14 @@
       "name": "🤡共和┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiGongHeGuoGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
       "searchable": 1,
       "changeable": 0
     },
@@ -10092,18 +10100,18 @@
     {
       "name": "平台直播",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/0?v=1798014006",
+      "url": "http://124.71.19.220/live/1/0?v=1798054806",
       "playerType": 1
     },
     {
       "name": "Guovin",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/1?v=1798014006"
+      "url": "http://124.71.19.220/live/1/1?v=1798054806"
     },
     {
       "name": "港澳台",
       "type": 0,
-      "url": "http://124.71.19.220/live/1/2?v=1798014006",
+      "url": "http://124.71.19.220/live/1/2?v=1798054806",
       "playerType": 1
     },
     {
