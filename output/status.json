@@ -1,9 +1,9 @@
 {
   "repo": "Zhufei8889/yingshicang-config",
-  "generated_at": "2026-12-23 19:53:03",
+  "generated_at": "2026-12-24 08:35:31",
   "total": 20,
-  "success": 9,
-  "failed": 11,
+  "success": 8,
+  "failed": 12,
   "sources": [
     {
       "id": "feimao",
@@ -12,7 +12,7 @@
       "url": "http://肥猫.net/tv",
       "used_url": "http://肥猫.net/tv",
       "error": "",
-      "updated_at": "2026-12-23 19:51:53"
+      "updated_at": "2026-12-24 08:34:03"
     },
     {
       "id": "wangerxiao",
@@ -21,7 +21,7 @@
       "url": "https://d.kstore.dev/download/9280/wex.json",
       "used_url": "https://d.kstore.dev/download/9280/wex.json",
       "error": "",
-      "updated_at": "2026-12-23 19:51:54"
+      "updated_at": "2026-12-24 08:34:03"
     },
     {
       "id": "laoliubei",
@@ -30,7 +30,7 @@
       "url": "https://raw.liucn.cc/box/m.json",
       "used_url": "https://raw.liucn.cc/box/m.json",
       "error": "",
-      "updated_at": "2026-12-23 19:51:54"
+      "updated_at": "2026-12-24 08:34:04"
     },
     {
       "id": "xiaoma",
@@ -57,7 +57,7 @@
       "url": "http://xhztv.top/xhz",
       "used_url": "http://xhztv.top/xhz",
       "error": "",
-      "updated_at": "2026-12-23 19:51:56"
+      "updated_at": "2026-12-24 08:34:08"
     },
     {
       "id": "shiguang",
@@ -75,7 +75,7 @@
       "url": "http://ztha.top/TVBox/GYCK.json",
       "used_url": "http://ztha.top/TVBox/GYCK.json",
       "error": "",
-      "updated_at": "2026-12-23 19:51:57"
+      "updated_at": "2026-12-24 08:34:10"
     },
     {
       "id": "fantaiying",
@@ -102,7 +102,7 @@
       "url": "http://124.71.19.220/c/1",
       "used_url": "http://124.71.19.220/c/1",
       "error": "",
-      "updated_at": "2026-12-23 19:52:36"
+      "updated_at": "2026-12-24 08:35:04"
     },
     {
       "id": "gaotianliuyun",
@@ -111,7 +111,7 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "used_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "error": "",
-      "updated_at": "2026-12-23 19:52:36"
+      "updated_at": "2026-12-24 08:35:04"
     },
     {
       "id": "okjack",
@@ -143,11 +143,11 @@
     {
       "id": "dxawi0",
       "name": "dxawi0",
-      "status": "success",
+      "status": "failed",
       "url": "https://xhdwc.tk/0",
-      "used_url": "https://dxawi.github.io/0/0.json",
-      "error": "",
-      "updated_at": "2026-12-23 19:52:58"
+      "used_url": "",
+      "error": "HTTP Error 404: Not Found",
+      "updated_at": null
     },
     {
       "id": "xiangyaqing",
@@ -156,7 +156,7 @@
       "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "used_url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "error": "",
-      "updated_at": "2026-12-23 19:52:58"
+      "updated_at": "2026-12-24 08:35:27"
     },
     {
       "id": "baohe",

@@ -19,7 +19,7 @@
 ## 二、源可用性状态
 
 <!-- STATUS:START -->
-🔄 最近更新:2026-12-23 19:53:03 · 成功 9/20 个源
+🔄 最近更新:2026-12-24 08:35:31 · 成功 8/20 个源
 
 | 源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -38,7 +38,7 @@
 | OK线路 | ❌ 失败 | `https://gitee.com/okjack/okk/raw/master/op.txt` |
 | 喵影视 | ❌ 失败 | `http://meowtv.top/tv` |
 | 巧技 | ❌ 失败 | `http://pandown.pro/tvbox/tvbox.json` |
-| dxawi0 | ✅ 成功 | `https://dxawi.github.io/0/0.json` |
+| dxawi0 | ❌ 失败 | `https://xhdwc.tk/0` |
 | 香雅情 | ✅ 成功 | `https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json` |
 | 宝盒VIP | ❌ 失败 | `https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json` |
 | 道长 | ❌ 失败 | `https://pastebin.com/raw/5NHaxyGR` |
