@@ -1,6 +1,6 @@
 {
   "repo": "Zhufei8889/yingshicang-config",
-  "generated_at": "2026-12-27 08:33:37",
+  "generated_at": "2026-12-27 18:47:30",
   "total": 20,
   "success": 8,
   "failed": 12,
@@ -12,7 +12,7 @@
       "url": "http://肥猫.net/tv",
       "used_url": "http://肥猫.net/tv",
       "error": "",
-      "updated_at": "2026-12-27 08:31:57"
+      "updated_at": "2026-12-27 18:46:17"
     },
     {
       "id": "wangerxiao",
@@ -21,7 +21,7 @@
       "url": "https://d.kstore.dev/download/9280/wex.json",
       "used_url": "https://d.kstore.dev/download/9280/wex.json",
       "error": "",
-      "updated_at": "2026-12-27 08:31:58"
+      "updated_at": "2026-12-27 18:46:20"
     },
     {
       "id": "laoliubei",
@@ -30,7 +30,7 @@
       "url": "https://raw.liucn.cc/box/m.json",
       "used_url": "https://raw.liucn.cc/box/m.json",
       "error": "",
-      "updated_at": "2026-12-27 08:31:58"
+      "updated_at": "2026-12-27 18:46:20"
     },
     {
       "id": "xiaoma",
@@ -57,7 +57,7 @@
       "url": "http://xhztv.top/xhz",
       "used_url": "http://xhztv.top/xhz",
       "error": "",
-      "updated_at": "2026-12-27 08:32:04"
+      "updated_at": "2026-12-27 18:46:22"
     },
     {
       "id": "shiguang",
@@ -75,7 +75,7 @@
       "url": "http://ztha.top/TVBox/GYCK.json",
       "used_url": "http://ztha.top/TVBox/GYCK.json",
       "error": "",
-      "updated_at": "2026-12-27 08:32:06"
+      "updated_at": "2026-12-27 18:46:23"
     },
     {
       "id": "fantaiying",
@@ -102,7 +102,7 @@
       "url": "http://124.71.19.220/c/1",
       "used_url": "http://124.71.19.220/c/1",
       "error": "",
-      "updated_at": "2026-12-27 08:33:03"
+      "updated_at": "2026-12-27 18:47:04"
     },
     {
       "id": "gaotianliuyun",
@@ -111,7 +111,7 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "used_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "error": "",
-      "updated_at": "2026-12-27 08:33:03"
+      "updated_at": "2026-12-27 18:47:04"
     },
     {
       "id": "okjack",
@@ -156,7 +156,7 @@
       "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "used_url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
       "error": "",
-      "updated_at": "2026-12-27 08:33:30"
+      "updated_at": "2026-12-27 18:47:26"
     },
     {
       "id": "baohe",
